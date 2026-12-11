@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design Gallery | Fold & Fly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">✈</span><span>Fold &amp; Fly</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Toggle menu</span><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a><a class="active" href="gallery.html">Gallery</a><a href="instructions.html">How to Fold</a><a href="tips.html">Flight Tips</a><a href="quiz.html">Quiz</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon">☾</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Design gallery</p>
+        <h1>Find your flying style.</h1>
+        <p>Compare three approachable designs and choose the one that fits your flight goal.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="slideshow" aria-roledescription="carousel" aria-label="Paper airplane design slideshow">
+          <div class="slide active">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="Modern open workspace with clean desks">
+            <div class="slide-caption"><span>01</span><div><h2>The Dart</h2><p>Fast, narrow, and ideal for open indoor space.</p></div></div>
+          </div>
+          <div class="slide">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85" alt="Bright natural landscape under an open sky">
+            <div class="slide-caption"><span>02</span><div><h2>The Glider</h2><p>Broad wings create a softer, longer flight.</p></div></div>
+          </div>
+          <div class="slide">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85" alt="Quiet lake and mountains in clear weather">
+            <div class="slide-caption"><span>03</span><div><h2>The Explorer</h2><p>A stable all-rounder that handles small adjustments well.</p></div></div>
+          </div>
+          <button class="slide-button prev" type="button" aria-label="Previous slide">←</button>
+          <button class="slide-button next" type="button" aria-label="Next slide">→</button>
+          <div class="slide-dots" aria-label="Choose slideshow slide"></div>
+        </div>
+
+        <div class="design-table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Design</th><th>Best for</th><th>Difficulty</th><th>Flight style</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Dart</strong></td><td>Distance</td><td>Easy</td><td>Fast and direct</td></tr>
+              <tr><td><strong>Glider</strong></td><td>Hang time</td><td>Medium</td><td>Slow and smooth</td></tr>
+              <tr><td><strong>Explorer</strong></td><td>Practice</td><td>Easy</td><td>Stable and forgiving</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">✈</span><span>Fold &amp; Fly</span></a><p>A beginner-friendly paper airplane field guide.</p></div>
+      <div><h2>Explore</h2><a href="gallery.html">Gallery</a><a href="instructions.html">Instructions</a><a href="tips.html">Tips</a><a href="quiz.html">Quiz</a></div>
+      <div><h2>Learn</h2><a href="https://www.nasa.gov/aeronautics/" target="_blank" rel="noopener">NASA Aeronautics</a><a href="https://www.grc.nasa.gov/www/k-12/airplane/" target="_blank" rel="noopener">NASA Beginner's Guide</a></div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; <span id="year"></span> Fold &amp; Fly</p><p><a href="#credits">Credits</a></p></div>
+  </footer>
+  <section class="credits container" id="credits"><h2>Credits</h2><p>Instructional content and page design are original for this project. Photography is from Unsplash.</p></section>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flight Quiz | Fold & Fly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">✈</span><span>Fold &amp; Fly</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Toggle menu</span><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="instructions.html">How to Fold</a><a href="tips.html">Flight Tips</a><a class="active" href="quiz.html">Quiz</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon">☾</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header quiz-header">
+      <div class="container">
+        <p class="eyebrow">Test your knowledge</p>
+        <h1>Paper airplane quiz</h1>
+        <p>Answer five quick questions about folding and flight.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container quiz-layout">
+        <form id="quiz-form" class="quiz-card">
+          <fieldset>
+            <legend><span>1</span> What helps most when you want crisp, accurate folds?</legend>
+            <label><input type="radio" name="q1" value="a"> Fold slowly on a flat surface</label>
+            <label><input type="radio" name="q1" value="b"> Crease with repeated wet folds</label>
+            <label><input type="radio" name="q1" value="c"> Leave the paper slightly uneven</label>
+          </fieldset>
+          <fieldset>
+            <legend><span>2</span> What should you change first if a plane turns left?</legend>
+            <label><input type="radio" name="q2" value="a"> Everything at once</label>
+            <label><input type="radio" name="q2" value="b"> Check both wings for symmetry</label>
+            <label><input type="radio" name="q2" value="c"> Use a heavier sheet</label>
+          </fieldset>
+          <fieldset>
+            <legend><span>3</span> Which paper is the best beginner choice?</legend>
+            <label><input type="radio" name="q3" value="a"> Thick cardboard</label>
+            <label><input type="radio" name="q3" value="b"> Standard printer paper</label>
+            <label><input type="radio" name="q3" value="c"> Tissue paper</label>
+          </fieldset>
+          <fieldset>
+            <legend><span>4</span> A dive toward the ground may indicate:</legend>
+            <label><input type="radio" name="q4" value="a"> A balanced nose</label>
+            <label><input type="radio" name="q4" value="b"> A warp or a too-light nose</label>
+            <label><input type="radio" name="q4" value="c"> Perfect lift</label>
+          </fieldset>
+          <fieldset>
+            <legend><span>5</span> What is the safest launch strategy?</legend>
+            <label><input type="radio" name="q5" value="a"> Aim near people</label>
+            <label><input type="radio" name="q5" value="b"> Start with a smooth, gentle throw</label>
+            <label><input type="radio" name="q5" value="c"> Throw toward a road</label>
+          </fieldset>
+          <button class="button primary quiz-submit" type="submit">Check answers</button>
+        </form>
+        <aside class="quiz-result" id="quiz-result" aria-live="polite">
+          <p class="eyebrow">Your result</p>
+          <div class="score-ring"><strong id="quiz-score">—</strong><span>of 5</span></div>
+          <h2 id="quiz-message">Ready to take flight?</h2>
+          <p id="quiz-detail">Choose an answer for every question.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">✈</span><span>Fold &amp; Fly</span></a><p>A beginner-friendly paper airplane field guide.</p></div>
+      <div><h2>Explore</h2><a href="gallery.html">Gallery</a><a href="instructions.html">Instructions</a><a href="tips.html">Tips</a><a href="quiz.html">Quiz</a></div>
+      <div><h2>Learn</h2><a href="https://www.nasa.gov/aeronautics/" target="_blank" rel="noopener">NASA Aeronautics</a><a href="https://www.grc.nasa.gov/www/k-12/airplane/" target="_blank" rel="noopener">NASA Beginner's Guide</a></div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; <span id="year"></span> Fold &amp; Fly</p><p><a href="#credits">Credits</a></p></div>
+  </footer>
+  <section class="credits container" id="credits"><h2>Credits</h2><p>Instructional content and page design are original for this project. Photography is from Unsplash.</p></section>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

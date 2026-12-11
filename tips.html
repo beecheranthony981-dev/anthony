@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flight Tips | Fold & Fly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">✈</span><span>Fold &amp; Fly</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Toggle menu</span><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="instructions.html">How to Fold</a><a class="active" href="tips.html">Flight Tips</a><a href="quiz.html">Quiz</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon">☾</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Tune for flight</p>
+        <h1>Small fixes, smoother flying.</h1>
+        <p>Use these practical checks when your plane dives, loops, or turns unexpectedly.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tips-grid">
+          <article class="tip-card"><span>01</span><h2>Check symmetry</h2><p>Hold the plane level and compare each wing. Uneven folds create uneven lift and early turns.</p></article>
+          <article class="tip-card"><span>02</span><h2>Throw smoothly</h2><p>Launch straight ahead at a gentle, consistent speed. A wrist snap can introduce unwanted roll.</p></article>
+          <article class="tip-card"><span>03</span><h2>Adjust one wing</h2><p>If the plane curves left, raise or straighten the right wing slightly. Change only one detail at a time.</p></article>
+          <article class="tip-card"><span>04</span><h2>Balance the nose</h2><p>A plane that stalls may need a slightly heavier, more forward nose. Add a tiny fold or keep the nose crisp.</p></article>
+        </div>
+
+        <div class="faq-section">
+          <div class="section-heading">
+            <p class="eyebrow">FAQ</p>
+            <h2>Common questions</h2>
+          </div>
+          <div class="accordion">
+            <article class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false"><span>Why does my plane keep diving?</span><span class="accordion-icon">+</span></button>
+              <div class="accordion-panel"><p>Check for bent wings, a tail-heavy fold, or a nose that is too light. Launch with less force and verify that the plane is not warped.</p></div>
+            </article>
+            <article class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false"><span>What is the best paper to use?</span><span class="accordion-icon">+</span></button>
+              <div class="accordion-panel"><p>Standard 80–90 gsm printer paper is ideal for beginners. Heavier paper can fly farther but needs stronger creases.</p></div>
+            </article>
+            <article class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false"><span>How can I make it turn less?</span><span class="accordion-icon">+</span></button>
+              <div class="accordion-panel"><p>Place the plane on a flat surface and look along the wing line. Smooth out asymmetry and straighten both wing tips.</p></div>
+            </article>
+            <article class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false"><span>Is a harder throw always better?</span><span class="accordion-icon">+</span></button>
+              <div class="accordion-panel"><p>No. Too much force can overpower a light design. Start gently and increase speed gradually while watching its pitch.</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">✈</span><span>Fold &amp; Fly</span></a><p>A beginner-friendly paper airplane field guide.</p></div>
+      <div><h2>Explore</h2><a href="gallery.html">Gallery</a><a href="instructions.html">Instructions</a><a href="tips.html">Tips</a><a href="quiz.html">Quiz</a></div>
+      <div><h2>Learn</h2><a href="https://www.nasa.gov/aeronautics/" target="_blank" rel="noopener">NASA Aeronautics</a><a href="https://www.grc.nasa.gov/www/k-12/airplane/" target="_blank" rel="noopener">NASA Beginner's Guide</a></div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; <span id="year"></span> Fold &amp; Fly</p><p><a href="#credits">Credits</a></p></div>
+  </footer>
+  <section class="credits container" id="credits"><h2>Credits</h2><p>Instructional content and page design are original for this project. Photography is from Unsplash.</p></section>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
