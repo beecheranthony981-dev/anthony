@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Take the paper airplane survey.">
+  <title>Survey | Fold &amp; Fly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Site header and main navigation -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✈</span><span>Fold &amp; Fly</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Toggle menu</span><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="contact.html">Survey</a>
+        <a href="instructions.html">How to Fold</a>
+        <a href="tips.html">Flight Tips</a>
+        <a href="quiz.html">Quiz</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon" aria-hidden="true">☾</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Survey page introduction -->
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Flight survey</p>
+        <h1>Which plane is your favorite?</h1>
+        <p>Tell us about your folding experience and help complete our class project.</p>
+      </div>
+    </section>
+
+    <!-- Contact and survey form -->
+    <section class="section">
+      <div class="container contact-layout">
+        <aside class="contact-panel contact-intro">
+          <p class="eyebrow">Join the flight log</p>
+          <h2>Ready for takeoff?</h2>
+          <p>Complete the short form. Required fields are marked and checked automatically before submission.</p>
+        </aside>
+
+        <div class="contact-panel">
+          <form id="survey-form" class="survey-form" novalidate>
+            <!-- Required text fields -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+                <span class="field-error" id="name-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                <span class="field-error" id="email-error"></span>
+              </div>
+            </div>
+
+            <!-- Favorite type radio buttons -->
+            <fieldset class="form-group" style="border:0;padding:0;margin:0">
+              <legend class="field-label">Favorite paper airplane type</legend>
+              <div class="radio-options">
+                <label><input type="radio" name="favorite" value="Dart"> Dart</label>
+                <label><input type="radio" name="favorite" value="Glider"> Glider</label>
+                <label><input type="radio" name="favorite" value="Stunt"> Stunt</label>
+              </div>
+            </fieldset>
+
+            <!-- Previous experience radio buttons -->
+            <fieldset class="form-group" style="border:0;padding:0;margin:0">
+              <legend class="field-label">Have you built a paper airplane before?</legend>
+              <div class="radio-options">
+                <label><input type="radio" name="built" value="Yes"> Yes</label>
+                <label><input type="radio" name="built" value="No"> No</label>
+              </div>
+            </fieldset>
+
+            <!-- Rating dropdown -->
+            <div class="form-group">
+              <label for="rating">Rating from 1-5</label>
+              <select id="rating" name="rating">
+                <option value="">Choose a rating</option>
+                <option value="1">1 - Beginner</option>
+                <option value="2">2</option>
+                <option value="3">3 - Good</option>
+                <option value="4">4</option>
+                <option value="5">5 - Amazing</option>
+              </select>
+            </div>
+
+            <!-- Comments textarea -->
+            <div class="form-group">
+              <label for="comments">Comments</label>
+              <textarea id="comments" name="comments" placeholder="Share a flight tip or your favorite folding memory..."></textarea>
+            </div>
+
+            <button class="button primary" type="submit">Submit Survey</button>
+            <div id="thank-you" class="thank-you" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">✈</span><span>Fold &amp; Fly</span></a><p>A high school paper airplane project.</p></div>
+      <div><h2>Explore</h2><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="contact.html">Survey</a></div>
+      <div><h2>Learn</h2><a href="https://www.nasa.gov/aeronautics/" target="_blank" rel="noopener">NASA Aeronautics</a><a href="https://www.grc.nasa.gov/www/k-12/airplane/" target="_blank" rel="noopener">NASA Beginner's Guide</a></div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; <span id="year"></span> Fold &amp; Fly</p><p>Built for a Software Technology project.</p></div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

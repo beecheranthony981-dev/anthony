@@ -221,3 +221,57 @@ $(function () {
     renderQuestion();
   }
 });
+
+// Survey form validation and personalized thank-you message
+document.addEventListener("DOMContentLoaded", function () {
+  var form = document.getElementById("survey-form");
+  if (!form) return;
+
+  function setError(fieldId, message) {
+    var error = document.getElementById(fieldId + "-error");
+    if (error) error.textContent = message;
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    var name = form.elements["name"].value.trim();
+    var email = form.elements["email"].value.trim();
+    var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    var valid = true;
+
+    setError("name", "");
+    setError("email", "");
+
+    if (!name) {
+      setError("name", "Please enter your name.");
+      valid = false;
+    }
+
+    if (!email) {
+      setError("email", "Please enter your email.");
+      valid = false;
+    } else if (!emailPattern.test(email)) {
+      setError("email", "Please enter a valid email address.");
+      valid = false;
+    }
+
+    if (!valid) {
+      var firstError = form.querySelector(".field-error:not(:empty)");
+      if (firstError) firstError.previousElementSibling.focus();
+      return;
+    }
+
+    var thankYou = document.getElementById("thank-you");
+    var favorite = form.querySelector('input[name="favorite"]:checked');
+    var extra = favorite ? " Your " + favorite.value + " choice is on the flight log!" : "";
+    thankYou.textContent = "Thank you, " + name + "! Your survey has been submitted." + extra;
+    thankYou.classList.add("show");
+    form.reset();
+  });
+
+  form.addEventListener("input", function (event) {
+    if (event.target.name === "name") setError("name", "");
+    if (event.target.name === "email") setError("email", "");
+  });
+});
