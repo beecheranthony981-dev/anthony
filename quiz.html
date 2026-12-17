@@ -6,7 +6,7 @@
   <title>Flight Quiz | Fold & Fly</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,50 +26,30 @@
       <div class="container">
         <p class="eyebrow">Test your knowledge</p>
         <h1>Paper airplane quiz</h1>
-        <p>Answer five quick questions about folding and flight.</p>
+        <p>Twenty challenge questions. Take your time, choose carefully, and ready for takeoff?</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container quiz-layout">
-        <form id="quiz-form" class="quiz-card">
-          <fieldset>
-            <legend><span>1</span> What helps most when you want crisp, accurate folds?</legend>
-            <label><input type="radio" name="q1" value="a"> Fold slowly on a flat surface</label>
-            <label><input type="radio" name="q1" value="b"> Crease with repeated wet folds</label>
-            <label><input type="radio" name="q1" value="c"> Leave the paper slightly uneven</label>
-          </fieldset>
-          <fieldset>
-            <legend><span>2</span> What should you change first if a plane turns left?</legend>
-            <label><input type="radio" name="q2" value="a"> Everything at once</label>
-            <label><input type="radio" name="q2" value="b"> Check both wings for symmetry</label>
-            <label><input type="radio" name="q2" value="c"> Use a heavier sheet</label>
-          </fieldset>
-          <fieldset>
-            <legend><span>3</span> Which paper is the best beginner choice?</legend>
-            <label><input type="radio" name="q3" value="a"> Thick cardboard</label>
-            <label><input type="radio" name="q3" value="b"> Standard printer paper</label>
-            <label><input type="radio" name="q3" value="c"> Tissue paper</label>
-          </fieldset>
-          <fieldset>
-            <legend><span>4</span> A dive toward the ground may indicate:</legend>
-            <label><input type="radio" name="q4" value="a"> A balanced nose</label>
-            <label><input type="radio" name="q4" value="b"> A warp or a too-light nose</label>
-            <label><input type="radio" name="q4" value="c"> Perfect lift</label>
-          </fieldset>
-          <fieldset>
-            <legend><span>5</span> What is the safest launch strategy?</legend>
-            <label><input type="radio" name="q5" value="a"> Aim near people</label>
-            <label><input type="radio" name="q5" value="b"> Start with a smooth, gentle throw</label>
-            <label><input type="radio" name="q5" value="c"> Throw toward a road</label>
-          </fieldset>
-          <button class="button primary quiz-submit" type="submit">Check answers</button>
-        </form>
+        <div id="quiz-form" class="quiz-card" aria-live="polite">
+          <div class="quiz-progress">
+            <span id="quiz-count">Question 1 of 20</span>
+            <span id="quiz-level" class="level-pill">Easy</span>
+          </div>
+          <div class="progress-track"><span id="progress-bar"></span></div>
+          <h2 id="quiz-question"></h2>
+          <div id="quiz-options" class="quiz-options"></div>
+          <div id="answer-explanation" class="answer-explanation" hidden></div>
+          <button id="next-question" class="button primary quiz-submit" type="button" hidden>Next question</button>
+        </div>
         <aside class="quiz-result" id="quiz-result" aria-live="polite">
           <p class="eyebrow">Your result</p>
-          <div class="score-ring"><strong id="quiz-score">—</strong><span>of 5</span></div>
+          <div class="score-ring"><strong id="quiz-score">—</strong><span>of 20</span></div>
           <h2 id="quiz-message">Ready to take flight?</h2>
-          <p id="quiz-detail">Choose an answer for every question.</p>
+          <p id="quiz-detail">Take as long as you need on each question.</p>
+          <strong id="quiz-percent">0%</strong>
+          <button id="restart-quiz" class="button quiz-restart" type="button" hidden>Restart quiz</button>
         </aside>
       </div>
     </section>
