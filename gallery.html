@@ -6,7 +6,7 @@
   <title>Design Gallery | Fold & Fly</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,8 +25,8 @@
     <section class="page-header">
       <div class="container">
         <p class="eyebrow">Design gallery</p>
-        <h1>Find your flying style.</h1>
-        <p>Compare three approachable designs and choose the one that fits your flight goal.</p>
+        <h1>Choose your aircraft.</h1>
+        <p>Explore 15 colorful designs, compare their flight traits, and find a new folding challenge.</p>
       </div>
     </section>
 
@@ -50,15 +50,20 @@
           <div class="slide-dots" aria-label="Choose slideshow slide"></div>
         </div>
 
-        <div class="design-table-wrap">
-          <table class="data-table">
-            <thead><tr><th>Design</th><th>Best for</th><th>Difficulty</th><th>Flight style</th></tr></thead>
-            <tbody>
-              <tr><td><strong>Dart</strong></td><td>Distance</td><td>Easy</td><td>Fast and direct</td></tr>
-              <tr><td><strong>Glider</strong></td><td>Hang time</td><td>Medium</td><td>Slow and smooth</td></tr>
-              <tr><td><strong>Explorer</strong></td><td>Practice</td><td>Easy</td><td>Stable and forgiving</td></tr>
-            </tbody>
-          </table>
+        <div class="gallery-heading">
+          <div><p class="eyebrow">Aircraft hangar</p><h2>15 flight-ready designs</h2></div>
+          <span class="gallery-badge">Easy &nbsp;•&nbsp; Medium &nbsp;•&nbsp; Hard</span>
+        </div>
+        <div class="airplane-grid" id="airplane-grid"></div>
+
+        <div class="comparison-section">
+          <div class="section-heading"><p class="eyebrow">Flight lab</p><h2>Design comparison</h2></div>
+          <div class="design-table-wrap">
+            <table class="data-table comparison-table">
+              <thead><tr><th>Design</th><th>Speed</th><th>Distance</th><th>Difficulty</th></tr></thead>
+              <tbody id="comparison-body"></tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
